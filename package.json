@@ -1,0 +1,41 @@
+{
+  "name": "grokbot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@xstate/react": "^6.0.0",
+    "axios": "^1.13.2",
+    "clsx": "^2.1.1",
+    "groq-sdk": "^0.36.0",
+    "lucide-react": "^0.554.0",
+    "next": "^16.0.4",
+    "openai": "^6.9.1",
+    "prosemirror-commands": "^1.7.1",
+    "prosemirror-history": "^1.5.0",
+    "prosemirror-keymap": "^1.2.3",
+    "prosemirror-model": "^1.25.4",
+    "prosemirror-schema-basic": "^1.2.4",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-transform": "^1.10.5",
+    "prosemirror-view": "^1.41.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "xstate": "^5.24.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
